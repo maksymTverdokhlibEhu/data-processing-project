@@ -1,0 +1,6 @@
+server_name,dc_location,os_type,cpu_cores,ram_mb
+srv-frankfurt-go,Frankfurt,Ubuntu 22.04,8,16384
+srv-frankfurt-py,Frankfurt,Ubuntu 22.04,8,16384
+srv-ny-java,New York,Debian 12,16,32768
+srv-ny-node,New York,Debian 12,16,32768
+srv-warsaw-back,Warsaw,Ubuntu 22.04,4,8192

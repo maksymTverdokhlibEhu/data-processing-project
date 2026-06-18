@@ -1,0 +1,5 @@
+app_code,app_name,programming_language,framework,developer_team
+billing-go,Billing Service,Go,Gin,Team-Alpha
+billing-python,Billing Service,Python,FastAPI,Team-Beta
+billing-java,Billing Service,Java,Spring Boot,Team-Gamma
+billing-node,Billing Service,Node.js,Express,Team-Delta
